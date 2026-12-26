@@ -1,5 +1,7 @@
 # Rollies
 
+![Rollies](https://wiki.3deathsaves.com/rollies/banner.png)
+
 ![Rollies Hero](https://wiki.3deathsaves.com/rollies/hero.png)
 
 ![GitHub release](https://img.shields.io/github/v/release/Sayshal/rollies?style=for-the-badge)
